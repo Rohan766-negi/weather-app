@@ -1,0 +1,9 @@
+.infoBoX{
+    text-align:center;
+
+}
+.cardCointainer{
+    display:flex;
+    justify-content:center;
+   
+}
