@@ -1,3 +1,73 @@
-.searchbox{
+.searchbox {
+    width: 100%;
+    padding: 45px 20px 20px;
+    box-sizing: border-box;
     text-align: center;
+}
+
+.searchHeading h2 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    color: #172033;
+}
+
+.searchHeading p {
+    margin: 8px 0 28px;
+    font-size: 15px;
+    color: #6b7280;
+}
+
+.searchbox form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.cityInput {
+    width: 300px;
+}
+
+.searchButton {
+    height: 56px !important;
+    padding: 0 28px !important;
+    border-radius: 10px !important;
+    text-transform: none !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+}
+
+.errorMessage {
+    margin-top: 15px !important;
+    color: #dc2626;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+
+    .searchbox {
+        padding: 30px 16px 15px;
+    }
+
+    .searchHeading h2 {
+        font-size: 26px;
+    }
+
+    .searchHeading p {
+        font-size: 14px;
+    }
+
+    .searchbox form {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .cityInput {
+        width: 100%;
+    }
+
+    .searchButton {
+        width: 100%;
+    }
 }
